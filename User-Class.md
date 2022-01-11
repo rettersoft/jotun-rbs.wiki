@@ -45,7 +45,7 @@ body: {
  ]
 }
 ```
-### Response
+# Response
 ```
 {
    count: int
