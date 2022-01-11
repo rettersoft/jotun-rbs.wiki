@@ -1,4 +1,4 @@
-### Works
+# Works
 
 ## `getWorks` Method
 Herhangi parametre almiyor.
@@ -48,14 +48,7 @@ body: {
 # Response
 ```
 {
-   count: int
-   works: [
-      {
-          id: string,
-          images: [
-          {url: string, tags: string[]}
-          ]
-      }
-   ]
+  statusCode: 200,
+  body: { work }
 }
 ```
