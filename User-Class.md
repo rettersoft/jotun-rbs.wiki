@@ -34,7 +34,15 @@ body: {
      province: string,
      district: string
     },
- images: WorkImage.array
+ images: [
+    {
+     id: string,
+     filename: string,
+     tags: string[],
+     contentType: string, (optional),
+     createdAt: number,
+    }
+ ]
 }
 ```
 Response
