@@ -1,6 +1,6 @@
-## Works
+### Works
 
-### `getWorks` Method
+## `getWorks` Method
 Herhangi parametre almiyor.
 
 Response
