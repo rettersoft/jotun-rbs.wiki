@@ -19,19 +19,24 @@ Response
 ```
 
 
-### `getWorks` Method
-Herhangi parametre almiyor.
+### `upsertWork` Method
 
 Request
 ```
 body: {
- name: string
-}
-queryStringParams: {
-  id: string
+ id: string,
+ createdAt: number,
+ customerFirstName: string,
+ customerLastName: string,
+ housingType: string,
+ packageType: string,
+ location: {
+     province: string,
+     district: string
+    },
+ images: WorkImage.array
 }
 ```
-
 Response
 ```
 {
