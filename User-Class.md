@@ -17,35 +17,4 @@ Response
    ]
 }
 
-Parametreler:
-{
- id: string,
- createdAt: number,
-    customerFirstName: string,
-    customerLastName: string,
-    housingType: string,
-    packageType: string,
-    location: {
-        province: string,
-        district: string
-    },
-    images: WorkImage.array
-}
-
-Response
-```
-{
- id: string,
- createdAt: number,
-    customerFirstName: string,
-    customerLastName: string,
-    housingType: string,
-    packageType: string,
-    location: {
-        province: string,
-        district: string
-    },
-    images: WorkImage.array
-}
-```
 
