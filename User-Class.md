@@ -62,4 +62,59 @@ body: {
 }
 ```
 
+### `upsertWork` Method
+
+Request
+```
+body: {
+ workId: string
+ image: 
+ tags,
+ contentType
+}
+```
+Response
+```
+{
+  statusCode: 200,
+  body: { work }
+}
+```
+
+### `addImage` Method
+
+Request
+```
+body: {
+ workId: string,
+ image: base64,
+ tags: string[],
+ contentType: string
+}
+```
+
+### `deleteImage` Method
+
+Request
+```
+body: {
+ workId: string,
+ imageId: string
+}
+```
+
+### `getImage` Method
+
+Request
+```
+body: {
+ workId: string,
+ imageId: string
+}
+```
+
+
+
+
+
 
