@@ -73,6 +73,14 @@ body: {
  contentType: string
 }
 ```
+Response
+```
+{
+  statusCode: 200,
+  body: { work }
+}
+```
+
 
 ### `deleteImage` Method
 
@@ -103,11 +111,7 @@ Response
   }
 }
 ```
-        
-
-,
-        }
-
+       
 
 
 
