@@ -62,25 +62,6 @@ body: {
 }
 ```
 
-### `upsertWork` Method
-
-Request
-```
-body: {
- workId: string
- image: 
- tags,
- contentType
-}
-```
-Response
-```
-{
-  statusCode: 200,
-  body: { work }
-}
-```
-
 ### `addImage` Method
 
 Request
