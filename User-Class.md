@@ -93,6 +93,20 @@ body: {
  imageId: string
 }
 ```
+Response
+```
+{
+  statusCode: 200,
+  body: b64String,
+  headers: {
+  'Content-Type': image.contentType
+  }
+}
+```
+        
+
+,
+        }
 
 
 
