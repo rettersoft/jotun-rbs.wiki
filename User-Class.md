@@ -52,3 +52,14 @@ Response
   body: { work }
 }
 ```
+
+### `deleteWork` Method
+
+Request
+```
+body: {
+ id: string
+}
+```
+
+
