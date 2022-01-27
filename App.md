@@ -12,15 +12,15 @@ Tüm bayilerin listesini verir.
 {
     "items": [
         {
-            "id": "1",
-            "merchantName": "Göztepe",
+            "id": string,
+            "merchantName": string,
             "address": {
-                "city": "izmir",
-                "district": "balçova"
+                "city": string,
+                "district": string
             },
-            "MerchantPhonenumber": "02322596474",
-            "fullName": "Doğukan Şahin",
-            "phonenumber": "05070501923"
+            "MerchantPhonenumber": string,
+            "fullName": string,
+            "phonenumber": string
         }
     ]
 }
