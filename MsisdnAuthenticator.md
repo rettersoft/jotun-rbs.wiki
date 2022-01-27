@@ -80,6 +80,7 @@ Kayıtlı kullanıcı, giriş yapabilir. SDK üzerinden authenticateWithCustomTo
 ```json
 {
     "message": "auth_success",
+    "status: "pending" | "approved" | "rejected",
     "customToken": "{string}"
 }
 ```
@@ -102,6 +103,7 @@ Kullanıcı kayıt edilmiştir, giriş yapabilir. SDK üzerinden authenticateWit
 ```json
 {
     "message": "signup_complete",
+    "status: "pending" | "approved" | "rejected",
     "customToken": "{string}"
 }
 ```
