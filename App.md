@@ -1,4 +1,10 @@
 # Kullanım
+```ts
+    const appObj = await rio.getCloudObject({classId: 'App'})
+    const res = await appObj.call({method: 'getMerchants'})
+    const merchants = res.body.items
+```
+
 
 # Metodlar
 
