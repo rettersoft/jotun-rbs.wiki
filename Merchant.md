@@ -19,3 +19,20 @@ Body içerisinde `msisdn` ve `profile` bekler.
     "message": "success"
 }
 ```
+
+### updateUser
+Body içerisinde `msisdn` ve `profile` bekler.
+
+```json
+{
+    "msisdn": "{string}",
+    "profile": "{object}"
+}
+```
+#### Response
+```json
+{
+    "message": "success"
+}
+```
+
