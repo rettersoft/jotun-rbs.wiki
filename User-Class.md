@@ -40,7 +40,7 @@ Body içerisine beklediği parametreler.
      "id": "{string}",
      "filename": "{string}",
      "tags": "string[]",
-     "contentType": "{string}", (optional),
+     "contentType": "{string}", (optional) Default: "image/jpeg"
     }
  ]
 }
@@ -73,7 +73,7 @@ Body içerisinden `id` bekler.
  "workId": "{string}",
  "image": "base64",
  "tags": "string[]",
- "contentType": "{string}" Default: {image/jpeg}
+ "contentType": "{string}" (optional) Default: "image/jpeg"
 }
 ```
 #### Response
