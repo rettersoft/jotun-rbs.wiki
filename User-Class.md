@@ -98,9 +98,9 @@ Body içerisinde `id` bekler.
 ```
 
 ### getImage
-Body içerisinde `workId` ve `imageId` bekler.
 
 #### Request
+Body içerisinde `workId` ve `imageId` bekler.
 ```json
 {
  "workId": "{string}",
