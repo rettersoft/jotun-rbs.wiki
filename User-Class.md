@@ -88,7 +88,7 @@ Body içerisinden `id` bekler.
 ### deleteImage
 
 #### Request
-Body içerisinde `workId` ve `imageId` bekler.
+Body içerisinden `workId` ve `imageId` bekler.
 
 ```json
 {
@@ -100,7 +100,7 @@ Body içerisinde `workId` ve `imageId` bekler.
 ### getImage
 
 #### Request
-Body içerisinde `workId` ve `imageId` bekler.
+Body içerisinden `workId` ve `imageId` bekler.
 ```json
 {
  "workId": "{string}",
@@ -118,8 +118,19 @@ Body içerisinde `workId` ve `imageId` bekler.
 }
 ```
        
+# Triggers
 
+### changeStatus 
 
+#### Request
+
+Body içerisinden `id` bekler.
+
+```json
+{
+    "id": "{string}"
+}
+```
 
 
 
