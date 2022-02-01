@@ -90,8 +90,8 @@ Body içerisinden `id` bekler.
 #### Request
 Body içerisinde `id` bekler.
 
-```
-body: {
+```json
+{
  "workId": "{string}",
  "imageId": "{string}"
 }
