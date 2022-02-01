@@ -151,7 +151,7 @@ Body içerisine bir parametre beklemez.
 
 #### Request
 
-Body içerisine bir parametre beklemez.
+Body içerisine bu parametreleri bekler.
 
 ```json
 {
@@ -161,6 +161,32 @@ Body içerisine bir parametre beklemez.
     "email": "{string}", (optional)
     "district": "{string}", (optional)
     "province": "{string}" (optional)
+}
+```
+
+# Addresses
+
+### upsertAddress 
+
+#### Request
+
+Body içerisinden `id` ve `addressData` parametrelerini bekler.
+
+```json
+{
+   "id":"{string}",
+   "addressData":"{object}"
+}
+```
+### deleteAddress 
+
+#### Request
+
+Body içerisinden `id` parametresi bekler.
+
+```json
+{
+   "id":"{string}"
 }
 ```
 
