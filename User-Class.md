@@ -88,7 +88,7 @@ Body içerisinden `id` bekler.
 ### deleteImage
 
 #### Request
-Body içerisinde `id` bekler.
+Body içerisinde `workId` ve `imageId` bekler.
 
 ```json
 {
