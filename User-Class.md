@@ -1,7 +1,6 @@
 # Works
 
  ### getWorks
-Body içerisine bir parametre beklemez.
 
 #### Response
 ```json
@@ -123,8 +122,6 @@ Body içerisinden `workId` ve `imageId` bekler.
 ### profile 
 
 #### Response
-
-Body içerisine bir parametre beklemez.
 
 ```json
 {
