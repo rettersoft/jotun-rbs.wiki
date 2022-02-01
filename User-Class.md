@@ -117,22 +117,7 @@ Body içerisinden `workId` ve `imageId` bekler.
   }
 }
 ```
-       
-# Triggers
-
-### changeStatus 
-
-#### Request
-
-Body içerisinden `id` bekler.
-
-```json
-{
-    "id": "{string}"
-}
-```
-
-       
+         
 # Profile
 
 ### profile 
