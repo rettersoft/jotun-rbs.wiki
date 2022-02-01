@@ -97,7 +97,7 @@ Body içerisinde `id` bekler.
 }
 ```
 
-### `getImage` Method
+### getImage
 Body içerisinde `workId` ve `imageId` bekler.
 
 #### Request
