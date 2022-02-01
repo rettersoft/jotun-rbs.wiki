@@ -57,7 +57,7 @@ Body içerisine beklediği parametreler.
 
 #### Request
 
-Body içerisinden  `id` bekler.
+Body içerisinden `id` bekler.
 
 ```json
 {
@@ -68,7 +68,7 @@ Body içerisinden  `id` bekler.
  ### addImage
 
 #### Request
-```
+```json
 {
  "workId": "{string}",
  "image": "base64",
@@ -87,32 +87,32 @@ Body içerisinden  `id` bekler.
 
 ### deleteImage
 
-Request
-Body içerisinden  `id` bekler.
+#### Request
+Body içerisinde `id` bekler.
 
 ```
 body: {
- workId: string,
- imageId: string
+ "workId": "{string}",
+ "imageId": "{string}"
 }
 ```
 
 ### `getImage` Method
 
-Request
-```
-body: {
- workId: string,
- imageId: string
+#### Request
+```json
+{
+ "workId": "{string}",
+ "imageId": "{string}"
 }
 ```
-Response
-```
+#### Response
+```json
 {
-  statusCode: 200,
-  body: b64String,
-  headers: {
-  'Content-Type': image.contentType
+  "statusCode": "200",
+  "body": "b64String",
+  "headers": {
+  "Content-Type": "image.contentType"
   }
 }
 ```
