@@ -98,6 +98,7 @@ body: {
 ```
 
 ### `getImage` Method
+Body içerisinde `workId` ve `imageId` bekler.
 
 #### Request
 ```json
