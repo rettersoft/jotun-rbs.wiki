@@ -45,17 +45,18 @@ Body içerisine beklediği parametreler.
  ]
 }
 ```
-Response
-```
+#### Response
+```json
 {
-  statusCode: 200,
-  body: { work }
+  "statusCode": 200,
+  "body": "{ work }"
 }
 ```
 
 ### deleteWork 
 
-Request
+#### Request
+
 Body içerisinden  `id` bekler.
 
 ```json
@@ -64,22 +65,22 @@ Body içerisinden  `id` bekler.
 }
 ```
 
-### `addImage` Method
+ ### addImage
 
-Request
-```
-body: {
- workId: string,
- image: base64,
- tags: string[],
- contentType: string
-}
-```
-Response
+#### Request
 ```
 {
-  statusCode: 200,
-  body: { work }
+ "workId": "{string}",
+ "image": "base64",
+ "tags": "string[]",
+ "contentType": "{string}"
+}
+```
+#### Response
+```json
+{
+  "statusCode": 200,
+  "body": "{ work }"
 }
 ```
 
