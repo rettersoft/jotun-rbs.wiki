@@ -1,9 +1,9 @@
 # Works
 
- ### `getWorks` Method
-Herhangi parametre almiyor.
+ ### getWorks
+Body içerisine bir parametre beklemez.
 
-Response
+#### Response
 ```
 {
    count: int
@@ -19,13 +19,14 @@ Response
 ```
 
 
-### `upsertWork` Method
+ ### upsertWork
 
-Request
+#### Request
+Body içerisinden  `captcha` ve `otp` bekler.
+
 ```
 body: {
  id: string,
- createdAt: number,
  customerFirstName: string,
  customerLastName: string,
  housingType: string,
