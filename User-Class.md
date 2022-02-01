@@ -4,14 +4,14 @@
 Body içerisine bir parametre beklemez.
 
 #### Response
-```
+```json
 {
-   count: int
-   works: [
+   "count": "{int}"
+   "works": [
       {
-          id: string,
-          images: [
-          {url: string, tags: string[]}
+          "id": "{string}",
+          "images": [
+          {"url": "{string}", "tags": "string[]"}
           ]
       }
    ]
@@ -22,26 +22,25 @@ Body içerisine bir parametre beklemez.
  ### upsertWork
 
 #### Request
-Body içerisinden  `captcha` ve `otp` bekler.
+Body içerisine beklediği parametreler.
 
-```
-body: {
- id: string,
- customerFirstName: string,
- customerLastName: string,
- housingType: string,
- packageType: string,
- location: {
-     province: string,
-     district: string
+```json
+{
+ "id": "{string}",
+ "customerFirstName": "{string}",
+ "customerLastName": "{string}",
+ "housingType": "{string}",
+ "packageType": "{string}",
+ "location": {
+     "province": "{string}",
+     "district": "{string}"
     },
- images: [
+ "images": [
     {
-     id: string,
-     filename: string,
-     tags: string[],
-     contentType: string, (optional),
-     createdAt: number,
+     "id": "{string}",
+     "filename": "{string}",
+     "tags": "string[]",
+     "contentType": "{string}", (optional),
     }
  ]
 }
@@ -54,12 +53,14 @@ Response
 }
 ```
 
-### `deleteWork` Method
+### deleteWork 
 
 Request
-```
-body: {
- id: string
+Body içerisinden  `id` bekler.
+
+```json
+{
+    "id": "{string}"
 }
 ```
 
@@ -83,9 +84,11 @@ Response
 ```
 
 
-### `deleteImage` Method
+### deleteImage
 
 Request
+Body içerisinden  `id` bekler.
+
 ```
 body: {
  workId: string,
