@@ -73,7 +73,7 @@ Body içerisinden `id` bekler.
  "workId": "{string}",
  "image": "base64",
  "tags": "string[]",
- "contentType": "{string}"
+ "contentType": "{string}" Default{image/jpeg}
 }
 ```
 #### Response
