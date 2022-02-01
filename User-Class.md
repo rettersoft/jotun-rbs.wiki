@@ -132,5 +132,40 @@ Body içerisinden `id` bekler.
 }
 ```
 
+       
+# Profile
+
+### profile 
+
+#### Response
+
+Body içerisine bir parametre beklemez.
+
+```json
+{
+    "body": "{ profile }"
+}
+```
+
+### updateProfile 
+
+#### Request
+
+Body içerisine bir parametre beklemez.
+
+```json
+{
+   "firstName": "{string}",
+    "lastName": "{string}",
+    "phoneNumber": "{string}",
+    "email": "{string}", (optional)
+    "district": "{string}", (optional)
+    "province": "{string}" (optional)
+}
+```
+
+
+
+
 
 
