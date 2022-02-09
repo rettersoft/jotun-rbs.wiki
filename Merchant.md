@@ -10,7 +10,14 @@ Body içerisinde `msisdn` ve `profile` bekler.
 ```json
 {
     "msisdn": "{string}",
-    "profile": "{object}"
+    "profile": {
+       "firstName": "{string}",
+       "lastName": "{string}",
+       "phoneNumber": "{string}",
+       "email": "{string}",
+       "district": "{string}",
+       "province": "{string}"
+   }
 }
 ```
 #### Response
@@ -26,7 +33,14 @@ Body içerisinde `msisdn` ve `profile` bekler.
 ```json
 {
     "msisdn": "{string}",
-    "profile": "{object}"
+    "profile": {
+       "firstName": "{string}",
+       "lastName": "{string}",
+       "phoneNumber": "{string}",
+       "email": "{string}",
+       "district": "{string}",
+       "province": "{string}"
+    }
 }
 ```
 #### Response
