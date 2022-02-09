@@ -15,7 +15,7 @@
       }
    ]
 }
-```z
+```
 
 
  ### upsertWork
@@ -230,7 +230,9 @@ Body içerisinden `id` parametresi bekler.
 
 ## addPaynetUserId
 
-### Request
+#### Request
+
+Body içerisinden `paynetUserId` parametresi bekler.
 
 ```json
 {
