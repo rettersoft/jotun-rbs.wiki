@@ -3,7 +3,8 @@
 # Metodlar
 
 ### setSession
-session_id, token_id, client_redirect_url
+#### Request
+body içerisinde `session_id`, `token_id`, `client_redirect_url`
 
 ```json
 {
