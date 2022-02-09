@@ -4,7 +4,7 @@
 
 ### setSession
 #### Request
-body içerisinde `session_id`, `token_id`, `client_redirect_url`
+body içerisinde `session_id`, `token_id`, `client_redirect_url` bekler.
 
 ```json
 {
