@@ -22,7 +22,7 @@ body içerisinde `session_id`, `token_id`, `client_redirect_url` bekler.
     "headers": {
         "location": 
          { 
-           "client_redirect_url": {"string"} 
+           "client_redirect_url": "{string}" 
          }
     }
 }
