@@ -25,16 +25,16 @@ Body içerisine beklediği parametreler.
 
 ```json
 {
- "id": "{string}",
- "customerFirstName": "{string}",
- "customerLastName": "{string}",
- "housingType": "{string}",
- "packageType": "{string}",
- "location": {
+  "id": "{string}",
+  "customerFirstName": "{string}",
+  "customerLastName": "{string}",
+  "housingType": "{string}",
+  "packageType": "{string}",
+  "location": {
      "province": "{string}",
      "district": "{string}"
     },
- "images": [
+  "images": [
     {
      "id": "{string}",
      "filename": "{string}",
@@ -47,9 +47,25 @@ Body içerisine beklediği parametreler.
 #### Response
 ```json
 {
-  "statusCode": 200,
-  "body": "{ work }"
+   "id": "{string}",
+   "customerFirstName": "{string}",
+   "customerLastName": "{string}",
+   "housingType": "{string}",
+   "packageType": "{string}",
+ "location": {
+     "province": "{string}",
+     "district": "{string}"
+    },
+ "images": [
+    {
+     "id": "{string}",
+     "filename": "{string}",
+     "tags": "string[]",
+     "contentType": "{string}"
+    }
+  ]
 }
+
 ```
 
 ### deleteWork 
@@ -67,6 +83,7 @@ Body içerisinden `id` bekler.
  ### addImage
 
 #### Request
+Body içerisine beklediği parametreler.
 ```json
 {
  "workId": "{string}",
@@ -78,8 +95,23 @@ Body içerisinden `id` bekler.
 #### Response
 ```json
 {
-  "statusCode": 200,
-  "body": "{ work }"
+   "id": "{string}",
+   "customerFirstName": "{string}",
+   "customerLastName": "{string}",
+   "housingType": "{string}",
+   "packageType": "{string}",
+ "location": {
+     "province": "{string}",
+     "district": "{string}"
+    },
+ "images": [
+    {
+     "id": "{string}",
+     "filename": "{string}",
+     "tags": "string[]",
+     "contentType": "{string}"
+    }
+  ]
 }
 ```
 
@@ -125,7 +157,13 @@ Body içerisinden `workId` ve `imageId` bekler.
 
 ```json
 {
-    "body": "{ profile }"
+    "firstName": "{string}",
+    "lastName": "{string}",
+    "phoneNumber": "{string}",
+    "email": "{string}",
+    "district": "{string}",
+    "province": "{string}" 
+
 }
 ```
 
