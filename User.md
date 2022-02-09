@@ -190,12 +190,18 @@ Body içerisine bu parametreleri bekler.
 
 #### Request
 
-Body içerisinden `id` ve `addressData` parametrelerini bekler.
+Body içerisine bu parametreleri bekler. 
 
 ```json
 {
    "id":"{string}",
-   "addressData":"{object}"
+   "addressData":{
+     "id": "{string}"
+     "city": "{string}"
+     "district": "{string}"
+     "building": "{string}"
+     "doorNumber": "{string}"
+   }
 }
 ```
 ### deleteAddress 
