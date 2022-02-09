@@ -20,7 +20,9 @@ body içerisinde `session_id`, `token_id`, `client_redirect_url` bekler.
 {
     "body": "data.state.private.paymentResponse",
     "headers": {
-        "location": { "client_redirect_url": {"string"} 
+        "location": 
+         { 
+           "client_redirect_url": {"string"} 
          }
     }
 }
