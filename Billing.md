@@ -3,7 +3,7 @@
 # Metodlar
 
 ### setSession
-Body içerisinde `msisdn` ve `profile` bekler.
+session_id, token_id, client_redirect_url
 
 ```json
 {
