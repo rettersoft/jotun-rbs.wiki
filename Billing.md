@@ -13,12 +13,6 @@ body içerisinde `session_id`, `token_id`, `client_redirect_url` bekler.
     "client_redirect_url": "{string}",
 }
 ```
-#### Response
-```json
-{
-    "": ""
-}
-```
 
 ### finishPayment
 Body içerisinde `msisdn` ve `profile` bekler.
