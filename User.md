@@ -15,7 +15,7 @@
       }
    ]
 }
-```
+```z
 
 
  ### upsertWork
@@ -216,8 +216,16 @@ Body içerisinden `id` parametresi bekler.
 }
 ```
 
+# Paynet
 
+### getPaymentToken 
 
+#### Response
 
+```json
+{
+   "paynetToken":"{string}"
+}
+```
 
 
