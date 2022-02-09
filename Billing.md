@@ -18,9 +18,9 @@ body içerisinde `session_id`, `token_id`, `client_redirect_url` bekler.
 #### Response
 ```json
 {
-    body: data.state.private.paymentResponse,
-    headers: {
-        location: data.state.public.client_redirect_url,
+    "body": "data.state.private.paymentResponse",
+    "headers": {
+        "location": "data.state.public.client_redirect_url"
     }
 }
 ```
