@@ -218,7 +218,7 @@ Body içerisinden `id` parametresi bekler.
 
 # Paynet
 
-### getPaymentToken 
+### getPaynetToken 
 
 #### Response
 
@@ -228,4 +228,13 @@ Body içerisinden `id` parametresi bekler.
 }
 ```
 
+## addPaynetUserId
+
+### Request
+
+```json
+{
+   "paynetUserId":"{string}"
+}
+```
 
