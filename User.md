@@ -224,7 +224,7 @@ Body içerisinden `id` parametresi bekler.
 
 ```json
 {
-   "paynetToken":"{string}"
+   "token":"{string}"
 }
 ```
 
