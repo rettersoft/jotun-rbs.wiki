@@ -12,3 +12,14 @@ body içerisinde ``, ``,  bekler.
     "": "{string}",
 }
 ```
+
+### markAsSeen
+#### Request
+body içerisinde ``, ``,  bekler.
+
+```json
+{
+    "": "{string}",
+    "": "{string}",
+}
+```
