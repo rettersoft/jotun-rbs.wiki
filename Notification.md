@@ -4,22 +4,21 @@
 
 ### setPushToken
 #### Request
-body içerisinde ``, ``,  bekler.
+body içerisinde `title`, `description` bekler.
 
 ```json
 {
-    "": "{string}",
-    "": "{string}",
+    "title": "{string}",
+    "description": "{string}"
 }
 ```
 
 ### markAsSeen
 #### Request
-body içerisinde ``, ``,  bekler.
+body içerisinde `notificationIds`  bekler.
 
 ```json
 {
-    "": "{string}",
-    "": "{string}",
+    "notificationIds": "{string}"
 }
 ```
