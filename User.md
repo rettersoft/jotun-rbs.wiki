@@ -260,8 +260,17 @@ Harcanabilir sadakat puanını ve harcanabilir sadakat puanı'nın tl karşılı
 ### updateSettings 
 
 #### Request
-
+Bildirim ayarı, anahtar kelimeleri {'notifications.email', 'notifications.sms', 'notifications.phoneCall'}
 Body içerisinden `key` ve `value` parametresi bekler.
+```json
+{
+   "notifications.email":"{boolean}"
+   "notifications.sms":"{boolean}"
+   "notifications.phoneCall":"{boolean}"
+}
+```
+
+ 'defaultPaymentMethod', 'defaultDeliveryMethod'
 
 ```json
 {
