@@ -240,3 +240,18 @@ Body içerisinden `paynetUserId` parametresi bekler.
 }
 ```
 
+# Loyalty
+
+### getSpendableLoyaltyPoint 
+
+#### Response
+
+Harcanabilir sadakat puanını ve harcanabilir sadakat puanı'nın tl karşılığını döner.
+
+```json
+{
+   "spendableLoyaltyPoint":"{number}",
+   "spendableTL":"{number}"
+}
+```
+
