@@ -270,13 +270,7 @@ Body içerisinden `key` ve `value` parametresi bekler.
 }
 ```
 
- 'defaultPaymentMethod', 'defaultDeliveryMethod'
 
-```json
-{
-
-}
-```
 
 
 
