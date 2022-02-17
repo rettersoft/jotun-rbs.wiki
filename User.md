@@ -255,3 +255,24 @@ Harcanabilir sadakat puanını ve harcanabilir sadakat puanı'nın tl karşılı
 }
 ```
 
+# Settings
+
+### updateSettings 
+
+#### Request
+
+Body içerisinden `key` ve `value` parametresi bekler.
+
+```json
+{
+
+}
+```
+
+
+
+
+
+
+
+
