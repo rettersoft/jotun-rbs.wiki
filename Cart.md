@@ -2,7 +2,7 @@
 
  ### setItems
 
-#### Response
+#### Request
 ```json
 {
    "id": "{string}",
