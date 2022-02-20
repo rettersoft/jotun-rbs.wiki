@@ -22,3 +22,20 @@ body içerisinde `notificationIds`  bekler.
     "notificationIds": "{string}"
 }
 ```
+
+### removeOne
+#### Request
+body içerisinde `notificationId`  bekler.
+
+```json
+{
+    "notificationId": "{string}"
+}
+```
+
+### removeOne
+#### Request
+
+```json
+
+```
