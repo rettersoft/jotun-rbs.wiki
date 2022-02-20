@@ -10,11 +10,11 @@
 }
 ```
 
- ### cartSummary
+ ### clear
 
 Sepeti temizler.
 
- ### setItems
+ ### cartSummary
 
 #### Request
 ```json
