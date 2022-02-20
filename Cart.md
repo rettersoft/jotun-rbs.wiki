@@ -1,1 +1,18 @@
-Welcome to the jotun-rbs wiki!
+# Works
+
+ ### getWorks
+
+#### Response
+```json
+{
+   "count": "{int}"
+   "works": [
+      {
+          "id": "{string}",
+          "images": [
+          {"url": "{string}", "tags": "string[]"}
+          ]
+      }
+   ]
+}
+```
