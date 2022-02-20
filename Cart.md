@@ -5,8 +5,7 @@
 #### Request
 ```json
 {
-   "id": "{string}",
-    
+   "id": "{string}"
 }
 ```
 
@@ -19,7 +18,6 @@ Sepeti temizler.
 #### Request
 ```json
 {
-   "id": "{string}",
-    
+   "id": "{string}"
 }
 ```
