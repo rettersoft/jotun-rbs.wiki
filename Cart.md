@@ -10,6 +10,16 @@
 }
 ```
 
- ### clear
+ ### cartSummary
 
 Sepeti temizler.
+
+ ### setItems
+
+#### Request
+```json
+{
+   "id": "{string}",
+    
+}
+```
