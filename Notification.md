@@ -16,7 +16,8 @@ Body içerisinde `title`, `description` bekler.
 
 ### markAsSeen
 #### Request
-body içerisinde `notificationIds`  bekler.
+Alınan `notificationIds` 'lere sahip olan `notificationId`' lerin `seen` ' lerini `true` yapar ve `seenAt` ' lerini `Date.Now()` ' a eşitler.
+Body içerisinde `notificationIds`  bekler.
 
 ```json
 {
