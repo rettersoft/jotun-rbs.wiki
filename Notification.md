@@ -5,7 +5,7 @@
 ### setPushToken
 #### Request
 Yeni bir cihaz ile girildiğinde oluşturulan Id' yi bu cihaza ekler.
-body içerisinde `title`, `description` bekler.
+Body içerisinde `title`, `description` bekler.
 
 ```json
 {
