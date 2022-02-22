@@ -19,6 +19,7 @@ Sepeti temizler.
 #### Request
 ```json
 {
-   "id": "{string}"
+   "merchantId": "{string}",
+   "segmentId": "{string}"
 }
 ```
