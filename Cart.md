@@ -5,7 +5,8 @@
 #### Request
 ```json
 {
-   "id": "{string}"
+   "sku": "{string}",
+   "qty": "{number}"
 }
 ```
 
