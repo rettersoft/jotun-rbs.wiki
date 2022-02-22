@@ -10,10 +10,6 @@
 }
 ```
 
- ### clear
-
-Sepeti temizler.
-
  ### cartSummary
 
 #### Request
@@ -23,3 +19,7 @@ Sepeti temizler.
    "segmentId": "{string}"
 }
 ```
+
+ ### clear
+
+Sepeti temizler.
