@@ -16,7 +16,7 @@ body içerisinde `session_id`, `token_id`, `client_redirect_url` bekler.
 
 ### ApproveDelivery
 #### Request
-body içerisinde `session_id`, `token_id`, `client_redirect_url` bekler.
+body içerisinde `isDelivered` bekler.
 
 ```json
 {
