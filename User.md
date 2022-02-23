@@ -267,6 +267,8 @@ Body içerisinden `key` ve `value` parametresi bekler.
    "notifications.email":"{boolean}"
    "notifications.sms":"{boolean}"
    "notifications.phoneCall":"{boolean}"
+   "defaultPaymentMethod":"{string}"
+   "defaultDeliveryMethod":"{string}"
 }
 ```
 
