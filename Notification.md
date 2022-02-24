@@ -49,10 +49,4 @@ body içerisinde `notificationId`  bekler.
 
 ### removeAll
 #### Request
-public state' in içerisinde notifications[] dizisi bekler. Bulunan notificationId' lere sahip notifications' ları siler.
-
-```json
-{
-   "notifications[]": "{string}"
-}
-```
+Tüm notificationları siler.
