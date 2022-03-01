@@ -194,14 +194,13 @@ Body içerisine bu parametreleri bekler.
 
 ```json
 {
-   "id":"{string}",
-   "addressData":{
-     "id": "{string}"
-     "city": "{string}"
-     "district": "{string}"
-     "building": "{string}"
-     "doorNumber": "{string}"
-   }
+    "id": "{string}"
+    "alias": "{string}"
+    "city": "{string}"
+    "district": "{string}"
+    "addressText": "{string}"
+    "building": "{string}"
+    "doorNumber": "{string}"
 }
 ```
 ### deleteAddress 
