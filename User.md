@@ -162,7 +162,8 @@ Body içerisinden `workId` ve `imageId` bekler.
     "phoneNumber": "{string}",
     "email": "{string}",
     "district": "{string}",
-    "province": "{string}" 
+    "province": "{string}",
+    "profilePicturePath": "{string}"
 
 }
 ```
@@ -175,12 +176,13 @@ Body içerisine bu parametreleri bekler.
 
 ```json
 {
-   "firstName": "{string}",
+    "firstName": "{string}",
     "lastName": "{string}",
     "phoneNumber": "{string}",
     "email": "{string}", (optional)
     "district": "{string}", (optional)
     "province": "{string}" (optional)
+    "profilePicturePath": "{string}" (optional)
 }
 ```
 
