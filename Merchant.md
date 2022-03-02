@@ -79,7 +79,8 @@ Body içerisinde `msisdn` ve `profile` bekler.
 #### Response
 ```json
 {
-  " orders":": "{Array}"
+    "orders": "[promotions]"
+}
 ```
 
 ### deletePromotion
