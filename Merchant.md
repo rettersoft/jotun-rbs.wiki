@@ -84,16 +84,17 @@ Body içerisinde `msisdn` ve `profile` bekler.
 ```
 
 ### deletePromotion
-Body içerisinde `asd` bekler.
+Body içerisinde `promotionId` ve `permanentlyDeleted` bekler.
 
 ```json
 {
-    "msisdn": "{string}"
+    "promotionId": "{string}",
+    "permanentlyDeleted": "{string}"
 }
 ```
 #### Response
 ```json
 {
-    "message": "success"
+    "promotion": "{object}"
 }
 ```
