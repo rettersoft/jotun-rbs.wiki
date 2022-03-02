@@ -52,7 +52,6 @@ Body içerisinde `msisdn` ve `profile` bekler.
 # Promotion
 
 ### addPromotion
-Body içerisinde `asd` bekler.
 
 ```json
 {
