@@ -52,7 +52,7 @@ Body içerisinde `msisdn` ve `profile` bekler.
 # Promotion
 
 ### addPromotion
-
+#### Request
 ```json
 {
     "promotionName": "{string}"
@@ -85,7 +85,7 @@ Body içerisinde `msisdn` ve `profile` bekler.
 
 ### deletePromotion
 Body içerisinde `promotionId` ve `permanentlyDeleted` bekler.
-
+#### Request
 ```json
 {
     "promotionId": "{string}",
