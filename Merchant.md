@@ -52,19 +52,11 @@ Body içerisinde `msisdn` ve `profile` bekler.
 # Promotion
 
 ### addPromotion
-Body içerisinde `msisdn` ve `profile` bekler.
+Body içerisinde `asd` bekler.
 
 ```json
 {
-    "msisdn": "{string}",
-    "profile": {
-       "firstName": "{string}",
-       "lastName": "{string}",
-       "phoneNumber": "{string}",
-       "email": "{string}",
-       "district": "{string}",
-       "province": "{string}"
-   }
+    "msisdn": "{string}"
 }
 ```
 #### Response
@@ -74,4 +66,17 @@ Body içerisinde `msisdn` ve `profile` bekler.
 }
 ```
 
+### deletePromotion
+Body içerisinde `asd` bekler.
 
+```json
+{
+    "msisdn": "{string}"
+}
+```
+#### Response
+```json
+{
+    "message": "success"
+}
+```
