@@ -72,15 +72,14 @@ Body içerisinde `msisdn` ve `profile` bekler.
         "productId": "{string}",
         "discount": "{number}",
     }
-    "startDate":"{number}",
-    "finishDate":"{number}"
+    "startDate": "{number}",
+    "finishDate": "{number}"
 }
 ```
 #### Response
 ```json
 {
-    "message": "success"
-}
+  " orders":": "{Array}"
 ```
 
 ### deletePromotion
