@@ -56,7 +56,13 @@ Body içerisinde `asd` bekler.
 
 ```json
 {
-    "msisdn": "{string}"
+    "promotionName": "{string}"
+    "promotionDescription": "{string}"
+    "promotionType": "{"SALE" OR "SPECIAL_DATE"}"
+    "condition",
+    "gift",
+    "startDate",
+    "finishDate"
 }
 ```
 #### Response
