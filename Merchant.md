@@ -58,11 +58,27 @@ Body içerisinde `asd` bekler.
 {
     "promotionName": "{string}"
     "promotionDescription": "{string}"
-    "promotionType": "{"SALE" OR "SPECIAL_DATE"}"
-    "condition",
-    "gift",
-    "startDate",
-    "finishDate"
+    "promotionType": "enum": [
+        "SALE",
+        "SPECIAL_DATE"
+      ]
+    "condition": {
+      "properties": {
+        "qty": "{number}",
+        "pack": "{number}",
+        "productId": "{string}",
+        "liter": "{number}",
+      }
+    }
+    "gift": {
+      "properties": {
+        "jotunPoint": "{number}",
+        "productId": "{string}",
+        "discount": "{number}",
+      }
+    }
+    "startDate":"{number}",
+    "finishDate":"{number}"
 }
 ```
 #### Response
