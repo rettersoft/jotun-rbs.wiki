@@ -62,19 +62,15 @@ Body içerisinde `msisdn` ve `profile` bekler.
         "SPECIAL_DATE"
       ]
     "condition": {
-      "properties": {
         "qty": "{number}",
         "pack": "{number}",
         "productId": "{string}",
         "liter": "{number}",
-      }
     }
     "gift": {
-      "properties": {
         "jotunPoint": "{number}",
         "productId": "{string}",
         "discount": "{number}",
-      }
     }
     "startDate":"{number}",
     "finishDate":"{number}"
