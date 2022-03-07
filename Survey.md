@@ -42,3 +42,19 @@ Eğer soru çoktan seçmeli ise `answers` içerisinde dizi olarak olabilecek cev
     ]
 }
 ```
+
+## submitSurvey
+
+Kullanıcının cevaplarını göndermek için kullanılır.
+
+
+```ts
+    const res = await surveyObj.call({
+        method: 'submitSurvey',
+        body: {
+            "{indexOfQuestion}": "{indexOfAnswer}",
+            "{indexOfQuestion2}": "{indexOfAnswer}",
+            ...
+        }
+    })
+```
