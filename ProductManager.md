@@ -26,3 +26,348 @@ body içerisinde eklenen ürünü döndürür.
    "listing": "{boolean}" //default(false)
 }
 ```
+
+## listProducts
+
+Bütün mevcut ürünleri listeler.
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
+
+## TriggerExport
+
+Bütün ürünleri ve attribute' larını içeren indirilebilir excel Url' si oluşturur.
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
+
+## GetFile
+
+Bütün ürünleri ve attribute' larını locale indirmek için kullanılır.
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
+## importProduct
+
+Excel ziplenip string formatına (base 64) çevrilmeli. Exceldeki productlar bu şekilde eklenebilir. Girilen kategoriler önceden eklenmiş olmalı.
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
+## importPrice
+
+Bütün ürünlerin fiyatı formata uygun bir şekilde excel formatından ziplenip string formatına (base 64) çevrilmeli.
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
+## searchProduct
+
+name attribute' una göre ürünleri array içersinde döndürür. Adına göre filtrelenebilir. Listenecek ürün sayısı girilebilir. Kaçıncı sıradan listelenmeye başlanılacağı girilebilir.
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
+## removeProduct
+
+Girilen id ye sahip ürün kaldırılır. Ürün yoksa uygun hata verilir.
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
+## upladImage
+
+Product ve kategorilere eklenebilir. Input üstüneki type' a göre belirlenir. ziplendikten sonra base 64 formatında gönderilmeli.
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
+## removeImage
+
+Kategori ve ya producttan kaldırılabilir girilen type a göre. Bulamazsa hata döner.
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
+## getProduct
+
+Verilen girilen Id ye sahip ürün döndürülür.
+Diğer fonksiyonlardan farklı olarak queryStringParams ile çağrılır ve ön bellekte tutulur.
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
+## getImage
+
+Girilen Id ye sahip Image döndürülür. Ziplendikten sonra base 64 formatında ister ve ön belleğe tutulur. Resize işlemleri yapılabilir.
+Diğer fonksiyonlardan farklı olarak queryStringParams ile çağrılır. 
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
+## getProductsByColor
+
+Color Id lere göre ürünleri listeler. Color yoksa hata döndürür.
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
+## getColorList
+
+Bütün colorları listeler.
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
+## searchColor
+
+Color' ın Id ve name attribute' larına göre arar ve eşleşen listeyi döndürür. Adına göre filtrelenebilir. Listenecek ürün sayısı girilebilir. Kaçıncı sıradan listelenmeye başlanılacağı girilebilir.
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
+## filterProductsbyCategory
+
+Tanımlı kategorilerden bir tanesini seçtikten sonra ürünler listelenir. Kategori ismine göre filtrelenebilir. Listenecek ürün sayısı girilebilir. Kaçıncı sıradan listelenmeye başlanılacağı girilebilir.
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
+## getSurfaceList
+
+Tanımlı tüm yüzeyleri listeler.
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
+## filterProductsbySurface
+
+Girdi olarak yüzeyin string formatını ister. Yüzey ismine göre filtrelenebilir. Listenecek ürün sayısı girilebilir. Kaçıncı sıradan listelenmeye başlanılacağı girilebilir.
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
+## getProdoductsbyBenefit
+
+Aynı benefit' lere sahip ürünler listelenir.
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
+## ImportColors
+
+Excel ziplenip base 64 formatında girilmeli. Sheet in ismi “Pigments” olmalı.
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
+## getPrice
+
+Color productId size a göre fiyat listelenir. Tüm ürünlerin fiyatı listelenebilir.
+
+#### Request
+
+```json
+{
+}
+```
+
+#### Response
+
+```json
+{
+}
+```
