@@ -31,35 +31,34 @@ body içerisinde eklenen ürünü döndürür.
 
 Bütün mevcut ürünleri listeler.
 
-#### Request
-
-```json
-{
-}
-```
-
 #### Response
 
 ```json
 {
+    "products": [
+        {
+            "id": "{string}",
+            "status": TrainingStatus,
+            "title": "{string}",
+            "description": "{string}",
+            "shortDescription": "{string}",
+            "points": "{string}",
+            "duration": "{string}",
+            "documents": ["{string}", "{string}"]
+        }
+    ]
 }
 ```
 
 ## TriggerExport
 
-Bütün ürünleri ve attribute' larını içeren indirilebilir excel Url' si oluşturur.
-
-#### Request
-
-```json
-{
-}
-```
+Bütün ürünleri ve attribute' larını içeren indirilebilir excel Url' si oluşturur. Excel'e ait bir id oluşturulur, döndürülür. Id' ye sahip excel State' e kaydedilir.
 
 #### Response
 
 ```json
 {
+   "Export job has been started: ${productExport.id}"
 }
 ```
 
