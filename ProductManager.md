@@ -130,7 +130,7 @@ name attribute' una göre ürünleri array içersinde döndürür. Adına göre 
 
 ```json
 {
-        results: {
+        "results": {
         "id": "{string}",
         "_createdBy": "{string}",
         "_updatedBy": "{string}",
