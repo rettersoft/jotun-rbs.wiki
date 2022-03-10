@@ -71,7 +71,7 @@ Bütün ürünleri ve attribute' larını locale indirmek için kullanılır. Qu
 ```json
 {
    "message": "{string}",
-   "code": "{number}
+   "code": "{number}"
 }
 ```
 ## importProduct
@@ -131,23 +131,23 @@ name attribute' una göre ürünleri array içersinde döndürür. Adına göre 
 ```json
 {
         results: {
-        "id": "{string}"
-        "_createdBy": "{string}"
-        "_updatedBy": "{string}"
-        "_createdAt": "{number}"
-        "_updatedAt": "{number}"
-        "attributes": "{Record<string, any>}"
+        "id": "{string}",
+        "_createdBy": "{string}",
+        "_updatedBy": "{string}",
+        "_createdAt": "{number}",
+        "_updatedAt": "{number}",
+        "attributes": "{Record<string, any>}",
         "images": {
-            "id": "{string}"
-            "tags": "{string[]}"
+            "id": "{string}",
+            "tags": "{string[]}",
             "url": "{string}"
-        }[];
-        "isEnabled": "{boolean}"
+        }[]
+        "isEnabled": "{boolean}",
         "hash": "{string}"
-    }[];
-    "q": "{string}"
-    "size": "{number}"
-    "from": "{number}"
+    }[]
+    "q": "{string}",
+    "size": "{number}",
+    "from": "{number}",
     "totalCount": "{number}"
 }
 ```
