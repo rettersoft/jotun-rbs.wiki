@@ -17,12 +17,12 @@ body içerisinde eklenen ürünü döndürür.
 ```json
 {
    "id": "{string}",
-   name: "{string}",
+   "name": "{string}",
    #type: "["string", "number", "boolean", "array", "enum", "record"]",
    #default: "z.any().optional()", //optional
-   isRequired: "{boolean}" //default: false,
-   isLocalized: "{boolean}" // default: false,
+   "isRequired": "{boolean}" //default: false,
+   "isLocalized": "{boolean}" // default: false,
    #options: z.string().array().optional(), // Possible Values
-   listing: "{boolean}" //default(false)
+   "listing": "{boolean}" //default(false)
 }
 ```
