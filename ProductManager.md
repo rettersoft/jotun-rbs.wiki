@@ -37,14 +37,6 @@ Bütün mevcut ürünleri listeler.
 {
     "products": [
         {
-            "id": "{string}",
-            "status": TrainingStatus,
-            "title": "{string}",
-            "description": "{string}",
-            "shortDescription": "{string}",
-            "points": "{string}",
-            "duration": "{string}",
-            "documents": ["{string}", "{string}"]
         }
     ]
 }
@@ -62,14 +54,15 @@ Bütün ürünleri ve attribute' larını içeren indirilebilir excel Url' si ol
 }
 ```
 
-## GetFile
+## getFile
 
-Bütün ürünleri ve attribute' larını locale indirmek için kullanılır.
+Bütün ürünleri ve attribute' larını locale indirmek için kullanılır. QuerryStringParams ile kullanılır yani get isteği ile çağrılır.
 
 #### Request
 
 ```json
 {
+   // const input = GetFileInput.parse(data.request.queryStringParams)
 }
 ```
 
@@ -77,6 +70,8 @@ Bütün ürünleri ve attribute' larını locale indirmek için kullanılır.
 
 ```json
 {
+   "message": "{string}",
+   "code": "{number}
 }
 ```
 ## importProduct
@@ -87,6 +82,7 @@ Excel ziplenip string formatına (base 64) çevrilmeli. Exceldeki productlar bu 
 
 ```json
 {
+   "content": "{string}"
 }
 ```
 
@@ -94,9 +90,10 @@ Excel ziplenip string formatına (base 64) çevrilmeli. Exceldeki productlar bu 
 
 ```json
 {
+   "message": "Products are upserted"
 }
 ```
-## importPrice
+## importPrices
 
 Bütün ürünlerin fiyatı formata uygun bir şekilde excel formatından ziplenip string formatına (base 64) çevrilmeli.
 
@@ -104,6 +101,7 @@ Bütün ürünlerin fiyatı formata uygun bir şekilde excel formatından ziplen
 
 ```json
 {
+    "content": "{string}"
 }
 ```
 
@@ -111,6 +109,7 @@ Bütün ürünlerin fiyatı formata uygun bir şekilde excel formatından ziplen
 
 ```json
 {
+    "message": "Prices are upserted"
 }
 ```
 ## searchProduct
@@ -121,6 +120,9 @@ name attribute' una göre ürünleri array içersinde döndürür. Adına göre 
 
 ```json
 {
+    "q": "{string}"
+    "size": "{number}"
+    "from": "{number}"
 }
 ```
 
@@ -128,6 +130,25 @@ name attribute' una göre ürünleri array içersinde döndürür. Adına göre 
 
 ```json
 {
+        results: {
+        "id": "{string}"
+        "_createdBy": "{string}"
+        "_updatedBy": "{string}"
+        "_createdAt": "{number}"
+        "_updatedAt": "{number}"
+        "attributes": "{Record<string, any>}"
+        "images": {
+            "id": "{string}"
+            "tags": "{string[]}"
+            "url": "{string}"
+        }[];
+        "isEnabled": "{boolean}"
+        "hash": "{string}"
+    }[];
+    "q": "{string}"
+    "size": "{number}"
+    "from": "{number}"
+    "totalCount": "{number}"
 }
 ```
 ## removeProduct
