@@ -191,7 +191,7 @@ Product ve kategorilere eklenebilir. Input üstüneki type' a göre belirlenir. 
 
 ```json
 {
-    "type": {"product" | "category"},
+    "type": "product" | "category",
     "id": "{string}",
     "tags": "{string[]}",
     "content": "{string}"
@@ -271,6 +271,11 @@ Diğer fonksiyonlardan farklı olarak queryStringParams ile çağrılır.
 
 ```json
 {
+    "id": "{string}",
+    "width": "{number}",
+    "height": "{number}",
+    "quality": "{number}",
+    "fit": "contain" | "cover" | "fill" | "inside" | "outside"
 }
 ```
 
@@ -278,6 +283,7 @@ Diğer fonksiyonlardan farklı olarak queryStringParams ile çağrılır.
 
 ```json
 {
+   "{string}" // resized image in base64 format
 }
 ```
 ## getProductsByColor
@@ -288,6 +294,7 @@ Color Id lere göre ürünleri listeler. Color yoksa hata döndürür.
 
 ```json
 {
+    "colorId": "{string}"
 }
 ```
 
@@ -295,6 +302,19 @@ Color Id lere göre ürünleri listeler. Color yoksa hata döndürür.
 
 ```json
 {
+    "_createdBy": "{string}",
+    "_updatedBy": "{string}",
+    "_createdAt": "{number}",
+    "_updatedAt": "{number}",
+    "id": "{string}",
+    "attributes": "{Record<string, any>"},
+    "images?: {
+        "id": "{string}",
+        "tags": "{string[]}",
+        "url": "{string}"
+    }[]
+    "isEnabled": "{boolean}",
+    "_hash": "{string}"
 }
 ```
 ## getColorList
@@ -305,6 +325,7 @@ Bütün colorları listeler.
 
 ```json
 {
+    "applicationArea": "E" | "I" | "IE" | "EI"
 }
 ```
 
@@ -312,6 +333,7 @@ Bütün colorları listeler.
 
 ```json
 {
+    "message: "{string}"
 }
 ```
 ## searchColor
@@ -322,6 +344,9 @@ Color' ın Id ve name attribute' larına göre arar ve eşleşen listeyi döndü
 
 ```json
 {
+    "q": "{string}",
+    "size": "{number}",
+    "from": "{number}"
 }
 ```
 
@@ -329,8 +354,21 @@ Color' ın Id ve name attribute' larına göre arar ve eşleşen listeyi döndü
 
 ```json
 {
+    "q": "{string}",
+    "size": "{number}",
+    "from": "{number}",
+    "results": {
+        "id": "{string}",
+        "name": "{string}",
+        "prices": "Record<string, number>",
+        "rgbCode": "{string}",
+        "baseCode": "{string}",
+        "baseName": "{string}"
+    }[]
+    "totalCount": "{number}"
 }
 ```
+
 ## filterProductsbyCategory
 
 Tanımlı kategorilerden bir tanesini seçtikten sonra ürünler listelenir. Kategori ismine göre filtrelenebilir. Listenecek ürün sayısı girilebilir. Kaçıncı sıradan listelenmeye başlanılacağı girilebilir.
