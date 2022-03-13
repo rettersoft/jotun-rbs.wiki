@@ -172,6 +172,7 @@ Girilen id ye sahip ürün kaldırılır. Ürün yoksa uygun hata verilir.
 
 ```json
 {
+    "id": "{string}"
 }
 ```
 
@@ -179,6 +180,7 @@ Girilen id ye sahip ürün kaldırılır. Ürün yoksa uygun hata verilir.
 
 ```json
 {
+    "message": "{"Product has been removed!"}"
 }
 ```
 ## upladImage
@@ -189,6 +191,10 @@ Product ve kategorilere eklenebilir. Input üstüneki type' a göre belirlenir. 
 
 ```json
 {
+    "type": "product" | "category",
+    "id": "{string}",
+    "tags": "{string[]}",
+    "content": "{string}"
 }
 ```
 
@@ -196,6 +202,7 @@ Product ve kategorilere eklenebilir. Input üstüneki type' a göre belirlenir. 
 
 ```json
 {
+     "message": "{"Image has been uploaded to ${input.type}"}"
 }
 ```
 ## removeImage
@@ -206,6 +213,9 @@ Kategori ve ya producttan kaldırılabilir girilen type a göre. Bulamazsa hata 
 
 ```json
 {
+    "type": "product" | "category",
+    "id": "{string}",
+    "imageId": "{string}"
 }
 ```
 
@@ -213,6 +223,7 @@ Kategori ve ya producttan kaldırılabilir girilen type a göre. Bulamazsa hata 
 
 ```json
 {
+    "message": "{`Image has been removed to ${input.type}`}"
 }
 ```
 ## getProduct
@@ -224,6 +235,7 @@ Diğer fonksiyonlardan farklı olarak queryStringParams ile çağrılır ve ön 
 
 ```json
 {
+    "id": "{string}"
 }
 ```
 
@@ -231,6 +243,23 @@ Diğer fonksiyonlardan farklı olarak queryStringParams ile çağrılır ve ön 
 
 ```json
 {
+    "id": "{string}",
+    "_createdBy": "{string}",
+    "_updatedBy": "{string}",
+    "_createdAt": "{number}",
+    "_updatedAt": "{number}",
+    "attributes": "{Record<string, any>}",
+    "images": {
+        "id": "{string}",
+        "tags": "{string[]}",
+        "url": "{string}"
+    }[]
+    "isEnabled": "{boolean}",
+    "hash": "{string}"
+    "headers": {
+      "Content-Type": "application/json",
+      "Cache-Control": "max-age=86400",
+    }
 }
 ```
 ## getImage
