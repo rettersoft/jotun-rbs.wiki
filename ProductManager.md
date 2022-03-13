@@ -180,7 +180,7 @@ Girilen id ye sahip ürün kaldırılır. Ürün yoksa uygun hata verilir.
 
 ```json
 {
-    "message": "{"Product has been removed!"}"
+    "message": "{'Product has been removed!'}"
 }
 ```
 ## upladImage
@@ -191,7 +191,7 @@ Product ve kategorilere eklenebilir. Input üstüneki type' a göre belirlenir. 
 
 ```json
 {
-    "type": "product" | "category",
+    "type": {"product" | "category"},
     "id": "{string}",
     "tags": "{string[]}",
     "content": "{string}"
@@ -202,7 +202,7 @@ Product ve kategorilere eklenebilir. Input üstüneki type' a göre belirlenir. 
 
 ```json
 {
-     "message": "{"Image has been uploaded to ${input.type}"}"
+     "message": "{'Image has been uploaded to ${input.type}'}"
 }
 ```
 ## removeImage
