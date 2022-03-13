@@ -47,7 +47,7 @@ Bütün mevcut ürünleri listeler.
                 "id": "{string}",
                 "tags": "{string[]}",
                 "url": "{string}"
-            }[];
+            }[]
             "isEnabled": "{boolean}",
             "_hash": "{string}"
         }
