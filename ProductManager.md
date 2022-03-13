@@ -37,6 +37,19 @@ Bütün mevcut ürünleri listeler.
 {
     "products": [
         {
+            "_createdBy": "{string}",
+            "_updatedBy?": "{string}",
+            "_createdAt?": "{number}",
+            "_updatedAt?": "{number}",
+            "id": "{string}",
+            "attributes": "Record<string, any>"
+            "images": {
+                "id": "{string}",
+                "tags": "{string[]}",
+                "url": "{string}"
+            }[];
+            "isEnabled": "{boolean}",
+            "_hash": "{string}"
         }
     ]
 }
