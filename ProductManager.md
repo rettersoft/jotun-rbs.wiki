@@ -417,7 +417,26 @@ Tanımlı tüm yüzeyleri listeler.
 
 ```json
 {
-    "any[]"
+    "q": "{string}",
+    "size": "{number}",
+    "from": "{number}",
+    "results": {
+        "_createdBy": "{string}",
+        "_updatedBy": "{string}",
+        "_createdAt": "{number}",
+        "_updatedAt": "{number}",
+        "id": "{string}",
+        "isEnabled": "{boolean}",
+        "_hash": "{string}",
+        "images": {
+            "id": "{string}",
+            "tags": "{string[]}",
+            "url": "{string}"
+        }[]
+        "attributes": Record<...>,
+    }[]
+    "totalCount": "{number}"
+}
 }
 ```
 ## filterProductsbySurface
@@ -468,7 +487,23 @@ Aynı benefit' lere sahip ürünler listelenir.
 
 ```json
 {
-    "any[]"
+    [
+        "_createdBy": "{string}",
+        "_updatedBy": "{string}",
+        "_createdAt": "{number}",
+        "_updatedAt": "{number}",
+        "id": "{string}",
+        "isEnabled": "{boolean}",
+        "_hash": "{string},
+        "images": {
+            "id": "{string}",
+            "tags": "{string[]}",
+            "url": "{string}",
+        }[]
+        "attributes": Record<...>,
+    }[]
+    "benefit": "{string}"
+    ]
 }
 ```
 ## ImportColors
