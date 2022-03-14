@@ -501,7 +501,7 @@ Aynı benefit' lere sahip ürünler listelenir.
         "_updatedAt": "{number}",
         "id": "{string}",
         "isEnabled": "{boolean}",
-        "_hash": "{string},
+        "_hash": "{string}",
         "images": {
             "id": "{string}",
             "tags": "{string[]}",
