@@ -16,14 +16,21 @@ body içerisinde eklenen ürünü döndürür.
 
 ```json
 {
-   "id": "{string}",
-   "name": "{string}",
-   #type: "["string", "number", "boolean", "array", "enum", "record"]",
-   #default: "z.any().optional()", //optional
-   "isRequired": "{boolean}" //default: false,
-   "isLocalized": "{boolean}" // default: false,
-   #options: z.string().array().optional(), // Possible Values
-   "listing": "{boolean}" //default(false)
+    {
+        "_createdBy": "{string}",
+        "_updatedBy?": "{string}",
+        "_createdAt?": "{number}",
+        "_updatedAt?": "{number}",
+        "id": "{string}",
+        "attributes": "Record<string, any>"
+        "images": {
+            "id": "{string}",
+            "tags": "{string[]}",
+            "url": "{string}"
+        }[]
+        "isEnabled": "{boolean}",
+        "_hash": "{string}"
+    }
 }
 ```
 
