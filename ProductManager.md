@@ -377,6 +377,9 @@ Tanımlı kategorilerden bir tanesini seçtikten sonra ürünler listelenir. Kat
 
 ```json
 {
+    "q": "("firca" | "rulo" | "aparatlar" | "kiyafet" | "kap" | "iccephe" | "discephe")[]",
+    "size": "{number}",
+    "from": "{number}"
 }
 ```
 
@@ -384,23 +387,37 @@ Tanımlı kategorilerden bir tanesini seçtikten sonra ürünler listelenir. Kat
 
 ```json
 {
+    "q": "{string}",
+    "size": "{number}",
+    "from": "{number}",
+    "results": {
+        "_createdBy": "{string}",
+        "_updatedBy": "{string}",
+        "_createdAt": "{number}",
+        "_updatedAt": "{number}",
+        "id": "{string}",
+        "isEnabled": "{boolean}",
+        "_hash": "{string}",
+        "images": {
+            "id": "{string}",
+            "tags": "{string[]}",
+            "url": "{string}"
+        }[]
+        "attributes": Record<...>,
+    }[]
+    "totalCount": "{number}"
+}
 }
 ```
-## getSurfaceList
+## getSurfaceList (((????))))
 
 Tanımlı tüm yüzeyleri listeler.
 
-#### Request
-
-```json
-{
-}
-```
-
 #### Response
 
 ```json
 {
+    "any[]"
 }
 ```
 ## filterProductsbySurface
@@ -411,6 +428,9 @@ Girdi olarak yüzeyin string formatını ister. Yüzey ismine göre filtrelenebi
 
 ```json
 {
+    "q": "{string}",
+    "size": "{number}",
+    "from": "{number}"
 }
 ```
 
@@ -418,23 +438,37 @@ Girdi olarak yüzeyin string formatını ister. Yüzey ismine göre filtrelenebi
 
 ```json
 {
+    "q": "{string}",
+    "size": "{number}",
+    "from": "{number}",
+    "results": {
+        "_createdBy": "{string}",
+        "_updatedBy": "{string}",
+        "_createdAt": "{number}",
+        "_updatedAt": "{number}",
+        "id": "{string}",
+        "isEnabled": "{boolean}",
+        "_hash": "{string}",
+        "images": {
+            "id": "{string}",
+            "tags": "{string[]}",
+            "url": "{string}"
+        }[]
+        "attributes": Record<...>,
+    }[]
+    "totalCount": "{number}"
+}
 }
 ```
 ## getProdoductsbyBenefit
 
 Aynı benefit' lere sahip ürünler listelenir.
 
-#### Request
-
-```json
-{
-}
-```
-
 #### Response
 
 ```json
 {
+    "any[]"
 }
 ```
 ## ImportColors
@@ -445,6 +479,7 @@ Excel ziplenip base 64 formatında girilmeli. Sheet in ismi “Pigments” olmal
 
 ```json
 {
+     "content": "{string}"
 }
 ```
 
@@ -452,6 +487,7 @@ Excel ziplenip base 64 formatında girilmeli. Sheet in ismi “Pigments” olmal
 
 ```json
 {
+    "message": "{`Colors are imported`}"
 }
 ```
 ## getPrice
@@ -462,6 +498,9 @@ Color productId size a göre fiyat listelenir. Tüm ürünlerin fiyatı listelen
 
 ```json
 {
+    "size": "{string}",
+    "productId": "{string}",
+    "colorId": "{string}"
 }
 ```
 
@@ -469,5 +508,7 @@ Color productId size a göre fiyat listelenir. Tüm ürünlerin fiyatı listelen
 
 ```json
 {
+    "basePrice": "{number}",
+    "pigmentPrice": "{number}"
 }
 ```
