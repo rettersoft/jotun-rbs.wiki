@@ -1,7 +1,7 @@
 # Kullanım
 ```ts
-    const surveyObj = await rio.getCloudObject({classId: 'ProductManager'})
-    await surveyObj.call({method: '{method}'})
+    const productObj = await rio.getCloudObject({classId: 'ProductManager'})
+    await productObj.call({method: '{method}'})
 ```
 
 
