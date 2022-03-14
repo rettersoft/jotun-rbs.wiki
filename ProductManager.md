@@ -416,7 +416,7 @@ Tanımlı kategorilerden bir tanesini seçtikten sonra ürünler listelenir. Kat
 }
 }
 ```
-## getSurfaceList (((????))))
+## getSurfaceList
 
 Tanımlı tüm yüzeyleri listeler.
 
