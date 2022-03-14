@@ -82,7 +82,7 @@ Bütün ürünleri ve attribute' larını locale indirmek için kullanılır. Qu
 
 ```json
 {
-   // const input = GetFileInput.parse(data.request.queryStringParams)
+   "id": "{string}"
 }
 ```
 
