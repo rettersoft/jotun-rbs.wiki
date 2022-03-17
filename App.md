@@ -28,6 +28,7 @@ Tüm bayilerin listesini verir.
             "fullName": string,
             "phonenumber": string
         }
-    ]
+    ],
+    "merchantId": "{string}"
 }
 ```
