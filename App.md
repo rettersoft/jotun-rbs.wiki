@@ -1,10 +1,10 @@
 # Kullanım
-```ts
-    const appObj = await rio.getCloudObject({classId: 'App'})
-    const res = await appObj.call({method: 'getMerchants'})
-    const merchants = res.body.items
-```
 
+```ts
+const appObj = await rio.getCloudObject({ classId: "App" });
+const res = await appObj.call({ method: "getMerchants" });
+const merchants = res.body.items;
+```
 
 # Metodlar
 
@@ -30,5 +30,22 @@ Tüm bayilerin listesini verir.
         }
     ],
     "merchantId": "{string}"
+}
+```
+
+## getTypesForWork
+
+İşler için `housingTypes` ve `packageTypes` bilgilerini döner.
+
+```json
+{
+  "housingTypes": [
+    "string",
+    ...
+  ],
+  "packageTypes": [
+    "string",
+    ...
+  ]
 }
 ```
